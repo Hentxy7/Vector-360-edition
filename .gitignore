@@ -1,0 +1,14 @@
+# Nunca versionar arquivos do jogo nem binarios de release
+*.apk
+*.s3e
+*.dz
+*.xex
+*.zip
+Vector360/
+save/
+Covers/
+Video/
+extraido/
+*.log
+__pycache__/
+build/
